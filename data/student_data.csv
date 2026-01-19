@@ -1,0 +1,9 @@
+study_hours,attendance,previous_score,parental_education,internet_access,final_score
+5,85,70,Graduate,Yes,78
+3,60,55,HighSchool,No,58
+7,90,88,Graduate,Yes,92
+2,50,45,HighSchool,No,48
+6,88,75,Graduate,Yes,85
+4,70,65,HighSchool,Yes,68
+8,95,90,Graduate,Yes,96
+1,40,35,HighSchool,No,42
